@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Data Table</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<div class="container">
+  <h2>💰 Simple Data Entry</h2>
+
+  <input type="text" id="search" class="search" placeholder="🔍 Search name...">
+
+  <div class="input-box">
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="number" id="amount" placeholder="Enter Amount">
+    <button onclick="addData()">Add</button>
+  </div>
+
+  <div class="table-wrapper">
+   <table>
+     <thead>
+      <tr>
+        <th>Name</th>
+        <th>Amount</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+     </thead>
+    <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
